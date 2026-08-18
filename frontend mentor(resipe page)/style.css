@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(30, 54%, 90%);
+    font-family: "outfit",sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.card{
+    width: 100%;
+    max-width: 700px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 35px ;
+    margin: 30px;
+}
+.card img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 30px
+}
+.card h1{
+ font-family: "young Serif", serif;
+ font-size: 40px;
+ margin-bottom: 20px;
+
+}
+.card p{
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 25px;
+    line-height: 1.7;
+
+}
+.preparation{
+    background-color: hsl(330, 100%, 98%);
+    margin-bottom: 15px;
+    padding: 25px;
+    border-radius: 15px;
+}
+.preparation h2{
+   color: hsl(332, 51%,32%);
+   font-size: 40px;
+   margin-bottom: 15px; 
+}
+.preparation ul{
+    margin-left: 20px;
+}
+.preparation li{
+    margin-bottom: 10px;
+    color: hsl(30, 10%, 34%);
+}
+.preparation span{
+    font-weight: bold;
+    
+}
+.ingredients{
+  margin-bottom: 30px;
+}
+.ingredients h2{
+    font-family: "young Serif",serif;
+    color: hsl(14,45%,36%);
+    margin-bottom: 15px;
+}
+.ingredients ul{
+    margin-left: 20px;
+}
+.ingredients li{
+    margin-bottom: 10px;
+}
+
+
+.instructions{
+    margin: 30px 0;
+}
+.instructions h2 {
+    font-family: "Young Sreif0",serif;
+    color :hsl(14, 45%, 36%);
+    margin-bottom: 15px;
+    
+}
+.instructions ol{
+margin-left: 20px;
+
+}
+.instructions li{
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+.nutrition h2{
+    font-family: "Young Sreif0",serif;
+    color :hsl(14, 45%, 36%);
+    margin-bottom: 15px;
+}
+.nutrition p{
+    margin-bottom: 20px;
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td{
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+td:last-child{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
